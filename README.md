@@ -102,7 +102,7 @@ If you find this tool useful, consider buying me a coffee:
 
 **Bitcoin (BTC):**
 ```
-bc1qnnh20ehd88a9jxzqhe4ahq6z5xfkhk4p5pgnhn
+
 ```
 
 ---
