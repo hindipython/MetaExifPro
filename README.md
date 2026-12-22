@@ -100,12 +100,19 @@ The executable will be in `dist/MetaExifPro.exe`
 
 If you find this tool useful, consider buying me a coffee:
 
-**Bitcoin (BTC):**
-```
+## ❤️ Thanks
+
+USDT (TRC20):
 
 ```
+TBtzcAiWroHQuvURrwjMXiRh4uG3Yfru7j
+```
 
----
+Bitcoin (BTC):
+
+```
+bc1qe0k47qldcerlry70xm88x7p4fjle2xxjt5tyef
+```
 
 ## 📝 License
 
